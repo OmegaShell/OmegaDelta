@@ -5,7 +5,32 @@
 <!-- omega-product-overview -->
 # Ω.Δ — OmegaDelta
 
-Storage and blockchain proofs. Current source baseline: IPFS Kubo; additional proof integration remains pending.
+### Decentralized Storage & Blockchain Proofs
+
+OmegaDelta is the data storage and integrity layer of OmegaShell, designed to connect decentralized storage technologies with blockchain-based verification mechanisms.
+
+## Capabilities & Development Goals
+
+- Content-addressed storage
+- Distributed file retrieval
+- Data integrity verification
+- Document and digital asset references
+- Blockchain-based proofs and timestamping
+- Storage services for Omega applications and AI agents.
+
+## Ecosystem Integration
+
+OmegaDelta is designed to provide shared storage and verification capabilities to Omega products.
+
+## Current Status
+
+IPFS infrastructure integration. Additional blockchain proof mechanisms remain under development.
+
+## Origin & License
+
+Based on [Kubo](https://github.com/ipfs/kubo), the open-source Go implementation of IPFS. See upstream license files.
+
+[OmegaShell ecosystem](https://github.com/OmegaShell)
 
 ---
 <!-- end omega-product-overview -->
