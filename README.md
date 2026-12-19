@@ -3,9 +3,8 @@
 </p>
 
 <!-- omega-product-overview -->
-# Ω.Δ — OmegaDelta
-
-### Decentralized Storage & Blockchain Proofs
+<h1 align="center">Ω.Δ — OmegaDelta</h1>
+<p align="center"><strong>Decentralized Storage &amp; Blockchain Proofs</strong></p>
 
 OmegaDelta is the data storage and integrity layer of OmegaShell, designed to connect decentralized storage technologies with blockchain-based verification mechanisms.
 
@@ -32,8 +31,13 @@ Based on [Kubo](https://github.com/ipfs/kubo), the open-source Go implementation
 
 [OmegaShell ecosystem](https://github.com/OmegaShell)
 
----
+
 <!-- end omega-product-overview -->
+
+## Upstream reference
+
+<details>
+<summary>Original Kubo / IPFS documentation (expand)</summary>
 
 <h1 align="center">
   <br>
@@ -263,3 +267,5 @@ Dual-licensed under Apache 2.0 and MIT:
 
 - [LICENSE-APACHE](LICENSE-APACHE)
 - [LICENSE-MIT](LICENSE-MIT)
+
+</details>
