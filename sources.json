@@ -1,0 +1,35 @@
+{
+  "product": "OmegaDelta",
+  "sources": [
+    {
+      "name": "CraftCloud",
+      "upstream": "https://github.com/itrycodinganditsbad/craft-cloud",
+      "fork": "https://github.com/OmegaShell/OmegaDelta-CraftCloud",
+      "branch": "main",
+      "commit": "98bbab3a98b0a03e4a97d5ff52a65289bbcddf65",
+      "github_license": "Apache-2.0",
+      "status": "candidate",
+      "path": "sources/CraftCloud"
+    },
+    {
+      "name": "CollabCraft",
+      "upstream": "https://github.com/wdunn001/collab-craft",
+      "fork": "https://github.com/OmegaShell/OmegaDelta-CollabCraft",
+      "branch": "main",
+      "commit": "d8cd69cbf9e4ee1950ba1b2dc5d0002eee639e32",
+      "github_license": "Apache-2.0",
+      "status": "candidate",
+      "path": "sources/CollabCraft"
+    },
+    {
+      "name": "PageStorage",
+      "upstream": "https://github.com/hayone1/craft-page-storage",
+      "fork": "https://github.com/OmegaShell/OmegaDelta-PageStorage",
+      "branch": "main",
+      "commit": "b6846cb31cb999e90ab2da42b41a10db19e9c0be",
+      "github_license": "Apache-2.0",
+      "status": "candidate",
+      "path": "sources/PageStorage"
+    }
+  ]
+}

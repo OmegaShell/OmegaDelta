@@ -1,0 +1,11 @@
+[submodule "sources/CraftCloud"]
+	path = sources/CraftCloud
+	url = https://github.com/OmegaShell/OmegaDelta-CraftCloud.git
+
+[submodule "sources/CollabCraft"]
+	path = sources/CollabCraft
+	url = https://github.com/OmegaShell/OmegaDelta-CollabCraft.git
+
+[submodule "sources/PageStorage"]
+	path = sources/PageStorage
+	url = https://github.com/OmegaShell/OmegaDelta-PageStorage.git
