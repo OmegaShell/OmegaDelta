@@ -8,6 +8,28 @@
 
 OmegaDelta is the data storage and integrity layer of OmegaShell, designed to connect decentralized storage technologies with blockchain-based verification mechanisms.
 
+<!-- omega-readiness-v1 -->
+
+## Development at a glance
+
+**Running IPFS foundation** · ■■■□□ **3/5** · updated 2026-12-21
+
+Kubo is running; Craft storage and collaboration sources are collected. Secure IPFS adapters and product integration are pending.
+
+**Source strategy:** Selected IPFS foundation: [Kubo](https://github.com/ipfs/kubo); [pinned source collection](https://github.com/OmegaShell/OmegaDelta/tree/source-collection/sources). [OmegaDelta-CraftCloud](https://github.com/OmegaShell/OmegaDelta-CraftCloud) · [OmegaDelta-CollabCraft](https://github.com/OmegaShell/OmegaDelta-CollabCraft) · [OmegaDelta-PageStorage](https://github.com/OmegaShell/OmegaDelta-PageStorage)
+
+**Next release gate:** Test encrypted authorized storage and independent RPC/IPFS interfaces.
+
+<details><summary>How to read readiness</summary>
+
+Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+
+R&D publication on rpcnode.ir is independent of commercial deployment approval.
+
+</details>
+
+<!-- end omega-readiness-v1 -->
+
 ## Capabilities & Development Goals
 
 - Content-addressed storage
